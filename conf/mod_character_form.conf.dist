@@ -1,0 +1,22 @@
+[worldserver]
+# ==============================================================================
+# MÓDULO: FORMA DE PERSONAJE (mod-character-form)
+# ==============================================================================
+# CharacterForm.Enable
+#        Habilita o deshabilita el módulo globalmente.
+#        Default: 1 (Habilitado)
+CharacterForm.Enable = 1
+
+# CharacterForm.IgnoreFaction
+#        0 - (Por defecto) Muestra opciones exclusivas según la facción + compartidas.
+#        1 - Muestra todas las opciones configuradas a todos los jugadores.
+CharacterForm.IgnoreFaction = 0
+
+# ==============================================================================
+# LISTA DE MODELOS / NPCs DISPONIBLES
+# Formato: ID:Nombre, ID2:Nombre2 (también soporta comillas en nombres, ej. ID:"Nombre")
+# Nota: Usa ID 0 para volver al modelo nativo de tu personaje.
+# ==============================================================================
+CharacterForm.Both = "0:Modelo Nativo (Sin cambio)"
+CharacterForm.Alliance = ""
+CharacterForm.Horde = ""
